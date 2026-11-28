@@ -64,6 +64,8 @@ Current work focuses on safe target validation, SSRF-resistant network checks, a
 
 ### 04 · [tapestree](https://github.com/tapestreehq)
 
+[![Tapestree repository signals](./assets/tapestree-telemetry.svg)](https://github.com/tapestreehq)
+
 A product I'm building for lean IT teams to plan, execute, validate, and learn from operational changes. Its application code is currently private; the public organization profile explains the product vision.
 
 `Next.js` `React` `TypeScript` `Supabase` `Azure` `Bicep` `Docker` `GitHub Actions`
